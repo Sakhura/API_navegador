@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 60px auto;
+    text-align: center;
+}
+
+button {
+    padding: 12px 24px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+    font-size: 16px;
+}
+
+#resultado {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 18px;
+    display: none; /* oculto al inicio */
+}
+
+.desde-gps {
+    background: #d4edda;
+    border: 2px solid #28a745;
+    color: #155724;
+}
+
+.desde-cache {
+    background: #fff3cd;
+    border: 2px solid #ffc107;
+    color: #856404;
+}
